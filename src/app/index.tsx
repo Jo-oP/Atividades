@@ -39,7 +39,10 @@ const ACTIVITIES = [
   { id: 'a9m', label: 'Atividade 9b', desc: 'Map',                    icon: '📍', route: '/Atividade 09-Map' },
   { id: 'a10', label: 'Atividade 10', desc: 'Navegação – Filmes',     icon: '🎬', route: '/Atividade 10-Navegacao' },
   { id: 'aad', label: 'Adega',        desc: 'Navegação Tabs',         icon: '🍷', route: '/Atividade Adega' },
-  { id: 'aln', label: 'Lanchonete',   desc: 'Navegação Stack',        icon: '🍔', route: '/Atividade Lanchonete' },
+  { id: 'aln',  label: 'Lanchonete',         desc: 'Navegação Stack',        icon: '🍔', route: '/Atividade Lanchonete' },
+  { id: 'alnd', label: 'Lanchonete Drawer',  desc: 'Navegação Drawer',       icon: '🍟', route: '/Atividade Lanchonete Drawer' },
+  { id: 'aaxi', label: 'Atividade Axios',    desc: 'Consumo de APIs',        icon: '🌐', route: '/Atividade Axios' },
+  { id: 'tpz',  label: 'PizzariaTop',        desc: 'API REST & CRUD',        icon: '🍕', route: '/TrabalhoPizzariaTop' },
 ];
 
 // ────────────────────────────────────────────────────────────────────────────
